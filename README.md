@@ -1,116 +1,166 @@
+
 <p align="center">
-  <img src="assets/logo.jpg" alt="THE CUBE Logo" width="220" />
+  <img src="assets/logo.jpg" alt="THE CUBE Logo" width="180" />
 </p>
 
-<h1 align="center">THE CUBE </h1>
+<h1 align="center">THE CUBE</h1>
 
 <p align="center">
-<b>Your Entertainment. Your Screen. Your Experience.</b>
+  <b>Your Entertainment. Your Screen. Your Experience.</b>
 </p>
 
 <p align="center">
-<a href="https://github.com/cybruGhost/cube/releases/latest">
-<img src="https://img.shields.io/github/v/release/cybruGhost/cube?label=Latest%20Version&style=for-the-badge&color=blueviolet">
-</a>
-<a href="https://github.com/cybruGhost/cube/releases/latest">
-<img src="https://img.shields.io/github/downloads/cybruGhost/cube/latest/total?label=Latest%20Release%20Downloads&style=for-the-badge&color=orange">
-</a>
-<a href="https://github.com/cybruGhost/cube/releases">
-<img src="https://img.shields.io/github/downloads/cybruGhost/cube/total?label=All-Time%20Downloads&style=for-the-badge&color=brightgreen">
-</a>
+  <a href="https://github.com/cybruGhost/cube/releases/latest">
+    <img src="https://img.shields.io/github/v/release/cybruGhost/cube?label=Latest%20Version&style=flat-square&color=ec4899" alt="Latest Version">
+  </a>
+  <a href="https://github.com/cybruGhost/cube/releases/latest">
+    <img src="https://img.shields.io/github/downloads/cybruGhost/cube/latest/total?label=Latest%20Release%20Downloads&style=flat-square&color=ea580c" alt="Latest Release Downloads">
+  </a>
+  <a href="https://github.com/cybruGhost/cube/releases">
+    <img src="https://img.shields.io/github/downloads/cybruGhost/cube/total?label=Total%20Downloads&style=flat-square&color=16a34a" alt="Total Downloads">
+  </a>
 </p>
 
 ---
 
-## 🍿 Something Worth Exploring
+## Overview
 
-Some things are better experienced than explained.
+**THE CUBE** is an independently developed multimedia
+application designed to deliver a modern, intuitive and
+consistent entertainment experience across multiple devices.
 
-**THE CUBE** is one of them. ❤️
+From mobile devices to larger screens, The Cube combines
+media discovery, personalized libraries, advanced playback
+controls and a carefully designed user interface.
 
-Built with passion, designed with care, and constantly improving.
+Built with attention to detail and continuously improved
+through community feedback.
 
-Whether you're on your Android phone, Android TV, desktop, or browser, there's something special waiting for you — with no subscriptions and no required account.
+## Features
 
-**Don't just take our word for it. Download the app and discover the gem for yourself. 💎**
+- **Media Discovery** — Explore categories, trending titles,
+  popular collections and personalized recommendations.
+- **Advanced Search** — Find and organize media through
+  an intuitive search experience.
+- **Continue Watching** — Resume playback from where
+  you previously stopped.
+- **Personal Library** — Organize your watchlist, favorites
+  and viewing history.
+- **Media Player** — Fullscreen playback, subtitle selection
+  and customizable playback preferences.
+- **Subtitle Support** — Integrated subtitle discovery
+  through OpenSubtitles.
+- **Offline Playback** — Download eligible media for
+  offline viewing where permitted.
+- **TV Experience** — Dedicated large-screen interface
+  with remote-control navigation.
+- **Customization** — Personalize your application
+  experience through configurable settings.
 
-### ✨ Highlights
-
-* **Multi-platform support:** One APK for Android phones and Android TV (plus a dedicated **CubeTV** option), native builds for Windows and Linux, and a browser version at [thecub.netlify.app](https://thecub.netlify.app).
-* **Discovery & catalog:** Browse trending movies and TV shows, resume watching with *Continue Watching*, explore *Popular for Kids*, and filter by genres, channels, or studios.
-* **Player & offline downloads:** Fullscreen video player, subtitle selection via OpenSubtitles, customizable playback/subtitle settings, and offline downloads.
-* **Companion app:** Check out **Cubic Music** for music streaming from the same developer.
-
-### 🖼️ Screenshots
+## Screenshots
 
 | Home | Explore |
 | :---: | :---: |
 | <img src="assets/home.jpg" alt="Home" width="240" /> | <img src="assets/explore.jpg" alt="Explore" width="240" /> |
 
-| Search | Top Rated Movies |
+| Search | Top Rated |
 | :---: | :---: |
-| <img src="assets/search.jpg" alt="Search" width="240" /> | <img src="assets/top-rated-movies.jpg" alt="Top Rated Movies" width="240" /> |
+| <img src="assets/search.jpg" alt="Search" width="240" /> | <img src="assets/top-rated-movies.jpg" alt="Top Rated" width="240" /> |
 
 | Downloads | Settings |
 | :---: | :---: |
 | <img src="assets/downloads.jpg" alt="Downloads" width="240" /> | <img src="assets/settings.jpg" alt="Settings" width="240" /> |
 
+## Supported Platforms
 
-### 🚀 Get The Cube
+| Platform | Edition |
+| --- | --- |
+| Android | The Cube |
+| Android TV | The Cube / CubeTV |
+| Fire TV & Fire Stick | TV Edition |
+| Windows | Desktop Edition |
+| Linux | Desktop Edition |
+| Web | Browser Edition |
 
-📱 **Android & Android TV**
+Features and availability may vary across platforms
+and application versions.
 
-👉 **[Download The Latest Version](https://github.com/cybruGhost/cube/releases/latest)**
+## Download & Installation
 
-💻 **Desktop & Web**
+### Android & Android TV
 
-🌐 **[Visit Our Website](https://thecub.netlify.app/)**
+Download the latest available application release
+from GitHub.
 
-▶️ **[Stream in Browser (No Install)](https://thecub4.vercel.app/)**
+**[Download Latest Release](https://github.com/cybruGhost/cube/releases/latest)**
 
-### 📺 Fire TV, Fire Stick & Android TV
+[Release Notes & Previous Versions](https://github.com/cybruGhost/cube/releases)
 
-Installing through the **Downloader** app?
+### Desktop & Web
 
-Simply enter:
+Visit the official project website for platform
+availability, desktop releases and installation guidance.
 
-# `3085564`
+**[Visit Official Website](https://thecub.netlify.app/)**
 
-And you're ready to go!
+## Companion Project
 
----
+### Cubic Music
 
-## ❤️ Made With Passion
+A free and open-source music application from the
+same developer, featuring music discovery, customizable
+playback and a dedicated listening experience.
 
-THE CUBE is an independently developed project, built for people who appreciate a great entertainment experience.
+[Explore Cubic Music](https://github.com/cybruGhost/Cubic-Music)
 
-It's constantly evolving, with new improvements, refinements, and features along the way.
+## Active Development
 
-Your feedback helps make it even better.
+The Cube continues to evolve with improvements focused on:
 
----
+- Playback reliability and performance.
+- User interface refinements.
+- Cross-platform compatibility.
+- Accessibility and navigation.
+- Application stability and security.
 
-## 🐛 Feedback & Suggestions
+## Feedback & Support
 
-Found something that could be better?
+Community feedback plays an important role in the
+development of The Cube.
 
-Feel free to [open an issue](https://github.com/cybruGhost/cube/issues).
+If you encounter an issue or have a suggestion,
+please use the GitHub issue tracker.
 
-Your ideas, suggestions, and feedback are always welcome.
+[Report an Issue or Suggest a Feature](https://github.com/cybruGhost/cube/issues)
 
----
+## Copyright & Responsible Use
 
-## 📜 License
+The Cube is intended for use with media that users
+are legally authorized to access.
 
-Licensed under the GNU General Public License v3.0.
-See [LICENSE](LICENSE) for details.
+Third-party trademarks, metadata, artwork and copyrighted
+materials belong to their respective rights holders.
+
+Users are responsible for complying with applicable
+copyright laws and third-party service terms.
+
+Copyright-related concerns can be submitted through
+the appropriate reporting channels.
+
+## License
+
+This project is licensed under the GNU General
+Public License v3.0.
+
+See [LICENSE](LICENSE) for further details.
 
 ---
 
 <p align="center">
-  <b>Made with ❤️ by <a href="https://github.com/cybruGhost">CyberGhost</a></b>
+  Independently developed and maintained by
+  <a href="https://github.com/cybruGhost">CyberGhost</a>.
 </p>
 
 <p align="center">
-  <i>THE CUBE — Experience it for yourself. 🍿</i>
+  <sub>if you found us then you are lucky.</sub>
 </p>
