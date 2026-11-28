@@ -2,7 +2,7 @@
   <img src="assets/logo.jpg" alt="THE CUBE Logo" width="220" />
 </p>
 
-<h1 align="center">✨ THE CUBE ✨</h1>
+<h1 align="center">THE CUBE </h1>
 
 <p align="center">
 <b>Your Entertainment. Your Screen. Your Experience.</b>
@@ -36,7 +36,7 @@ Whether you're on your Android phone, Android TV, desktop, or browser, there's s
 
 ### ✨ Highlights
 
-* **Multi-platform support:** One APK for Android phones and Android TV (plus a dedicated **CubeTV** option), native builds for Windows and Linux, and a browser version at [thecub4.vercel.app](https://thecub4.vercel.app/).
+* **Multi-platform support:** One APK for Android phones and Android TV (plus a dedicated **CubeTV** option), native builds for Windows and Linux, and a browser version at [thecub.netlify.app](https://thecub.netlify.app).
 * **Discovery & catalog:** Browse trending movies and TV shows, resume watching with *Continue Watching*, explore *Popular for Kids*, and filter by genres, channels, or studios.
 * **Player & offline downloads:** Fullscreen video player, subtitle selection via OpenSubtitles, customizable playback/subtitle settings, and offline downloads.
 * **Companion app:** Check out **Cubic Music** for music streaming from the same developer.
